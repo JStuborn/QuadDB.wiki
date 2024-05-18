@@ -27,9 +27,3 @@ The .qdb extension is used for files that store JSONL (JSON Lines) data, where e
    - After encryption, the data is compressed using the GZip compression method. GZip is a popular compression algorithm that reduces the file size, making it easier to store and transfer while maintaining the integrity of the original data.
 
 Together, these processes provide a secure and efficient way to store JSONL data, making the .qdb extension suitable for applications that require both data protection and optimization of storage space.
-
-## Planned Functionalities
-Planned features have been moved [here](https://github.com/CyberDefenseEd/QuadDB/markdown/FUTURE.md)
-
-## API Docs
-API docs have been moved [here](https://github.com/CyberDefenseEd/QuadDB/markdown/REST.md)
